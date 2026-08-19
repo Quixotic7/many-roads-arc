@@ -46,11 +46,28 @@ function event_arc(n,d)
     print('selected ' .. sel_i .. ': ' .. scripts[sel_i])
 end
 
+function is_valid()
+    if #scripts < 1 then return false end
+    if z == 0 then return false end
+    return true
+end
+
+function load_print()
+    print('loading ' .. sel_i .. ': ' .. scripts[sel_i])
+end
+
 function event_arc_key(z)
-    if #scripts < 1 then return end
-    if z == 1 then
-        print('loading ' .. sel_i .. ': ' .. scripts[sel_i])
-        collectgarbage()
-        require(scripts[sel_i])
-    end
+    if not is_valid() then return end
+    
+    load_print()
+    
+    local n = scripts[sel_i]
+    draw_sel = nil
+    event_arc = nil
+    is_valid = nil
+    load_print = nil
+    exclude_files = nil
+    scripts = nil
+    collectgarbage()
+    require(n)
 end
