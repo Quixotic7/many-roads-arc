@@ -18,8 +18,15 @@ On launch many-roads iterates over the lua scripts currently installed on the mo
 
 Many-roads can currently launch up to 64 scripts. The script was built and tested using a monome arc 2025 iii version.
 
+## Notes
+This script does not need many more features. It is designed to be very lightweight to not conflict with larger scripts. 
+
+I have split the file into two pieces which makes it as lightweight as possible, while also allowing for adding more features to many-roads-data.lua
+
 ## Acknowledgements
 
-Credit to original [grid iii many roads script](https://github.com/boreal-ground/many-roads) by boreal-ground
+Credit to original [grid iii many roads script](https://github.com/boreal-ground/many-roads) by [boreal-ground](https://llllllll.co/u/boreal_ground) 
+
+Credit to Alex Beels [3-foot-1](https://llllllll.co/u/3-foot-1/summary) for adding in morse code rendering of script names
 
 Credit to [monome](https://monome.org/) for creating the monome grid, and all their work on implementing the iii lua scripting environment.
